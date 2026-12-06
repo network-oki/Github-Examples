@@ -1,0 +1,19 @@
+name: "Dependent jobs"
+
+on: [push]
+
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: StepA
+        run: echo "Hello"
+  job2:
+    runs-on: ubuntu-latest
+    needs: job1
+    steps:
+      - name: StepB
+        run: echo "World" 
+
+        
+
