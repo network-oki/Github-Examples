@@ -10,3 +10,9 @@ jobs:
         run: |
           echo "Hello from the workflow command!"
           echo "::set-output name=example-output::This is an example output"
+      - name: "Step 2"
+        run: |
+          echo "MY_VAL=hello" >> $GITHUB_ENV
+      - name: "Step 3"
+        run: |
+          echo $MY_VAL
