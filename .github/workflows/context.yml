@@ -1,0 +1,12 @@
+name: Context variables
+
+on: [push, pull_request]
+
+jobs:
+    context_variables:
+      runs-on: ubuntu-latest
+      steps:
+        - name: "My step"
+          env:
+            MYACTION: ${{ github.action }}
+          run: echo "Hello! $MYACTION"
