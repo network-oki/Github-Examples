@@ -1,0 +1,12 @@
+name: "Workflow commands"
+
+on: [push, pull_request]
+
+jobs:
+  workflow-commands:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Run a workflow command"
+        run: |
+          echo "Hello from the workflow command!"
+          echo "::set-output name=example-output::This is an example output"
