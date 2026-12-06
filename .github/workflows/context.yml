@@ -10,3 +10,4 @@ jobs:
           env:
             MYACTION: ${{ github.action }}
           run: echo "Hello! $MYACTION"
+          MY_ACTOR: ${{ github.actor }}
