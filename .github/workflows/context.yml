@@ -9,6 +9,8 @@ jobs:
         - name: "My step"
           env:
             MYACTION: ${{ github.action }}
-            MY_ACTOR: ${{ github.actor }}
           run: echo "My action is $MYACTION"
-          run: echo "Actor if action is $MY_ACTOR"
+        - name: "My second step"
+          env: 
+            MYACTOR: ${{ github.actor }}
+          run: echo "Actor of action is %MYACTOR"
