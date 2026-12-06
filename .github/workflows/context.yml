@@ -8,8 +8,8 @@ jobs:
       steps:
         - name: "My step"
           run: |
-            echo "My action is $MYACTION"
-            echo "Actor of action is %MYACTOR"
+            echo "My action is $MY_ACTION"
+            echo "Actor of action is %MY_ACTOR"
           env:
-            MYACTION: ${{ github.action }}
-            MYACTOR: ${{ github.actor }}
+            MY_ACTION: ${{ github.action }}
+            MY_ACTOR: ${{ github.actor }}
