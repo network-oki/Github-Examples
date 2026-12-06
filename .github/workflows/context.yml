@@ -7,10 +7,9 @@ jobs:
       runs-on: ubuntu-latest
       steps:
         - name: "My step"
+          run: |
+            echo "My action is $MYACTION"
+            echo "Actor of action is %MYACTOR"
           env:
             MYACTION: ${{ github.action }}
-          run: echo "My action is $MYACTION"
-        - name: "My second step"
-          env: 
             MYACTOR: ${{ github.actor }}
-          run: echo "Actor of action is %MYACTOR"
